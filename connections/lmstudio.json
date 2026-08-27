@@ -1,0 +1,9 @@
+{
+  "interface": "local",
+  "base_url": "http://localhost:1234",
+  "model": "qwen/qwen3.8-27b-mlx",
+  "params": {
+    "reasoning_effort": "none",
+    "max_tokens": 4096
+  }
+}
