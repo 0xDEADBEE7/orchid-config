@@ -1,4 +1,10 @@
 {
-  "policy": "orchestrator",
-  "prompt": "orchestrator"
+  "prompt": "orchestrator",
+  "connection": "codex",
+  "tools": [
+    "bash",
+    "fs_read",
+    "fs_edit"
+  ],
+  "max_tokens": 120000
 }

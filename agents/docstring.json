@@ -1,4 +1,10 @@
 {
-  "policy": "default",
-  "prompt": "docstring"
+  "prompt": "docstring",
+  "connection": "codex",
+  "tools": [
+    "bash",
+    "fs_read",
+    "fs_edit"
+  ],
+  "max_tokens": 120000
 }
