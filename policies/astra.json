@@ -1,0 +1,8 @@
+{
+  "active_connection": 0,
+  "connections": ["codex-astra"],
+  "max_tokens": 120000,
+  "permissions": {
+    "tools": ["bash", "fs_read", "fs_edit"]
+  }
+}

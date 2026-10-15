@@ -1,6 +1,6 @@
 {
   "active_connection": 1,
-  "connections": ["echo", "codex", "lmstudio"],
+  "connections": ["echo", "codex", "lmstudio", "codex-sol", "codex-astra"],
   "max_tokens": 120000,
   "permissions": {
     "tools": ["bash", "fs_read", "fs_edit"]
