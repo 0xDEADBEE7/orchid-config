@@ -14,21 +14,22 @@ description: Delegate work to Orchid agents, coordinate parallel sessions and Gi
 - [Choose which tasks can start together](dependencies.md)
 - [Give a worker a bounded assignment](assignment.md)
 
+## Git branches and worktrees
+
+- [Choose a branching strategy](branches.md)
+- [Choose a workspace for each writer](workspaces.md)
+- [Prepare a Git worktree for a worker](worktrees.md)
+- [Integrate only the commits you inspected](integration.md)
+- [Resolve a conflict without losing either intent](conflicts.md)
+
 ## Run the work
 
-- [Choose a workspace for each writer](workspaces.md)
 - [Start or resume an Orchid worker](dispatch.md)
 - [Act on child notifications](notifications.md)
 - [Recover an interrupted assignment](recovery.md)
 
-## Deliver a change
-
-- [Integrate only the commits you inspected](integration.md)
-- [Resolve a conflict without losing either intent](conflicts.md)
+## Related
 - [Review the exact candidate](review.md)
 - [Leave a handoff another session can verify](handoff.md)
-
-## Related
-
-- [GitHub PR creation](../pr-create/SKILL.md)
-- [GitHub PR review](../pr-review/SKILL.md)
+- [Prepare a pull request for approval](pull-request.md)
+- [Draft a review for the user to approve](review-comments.md)

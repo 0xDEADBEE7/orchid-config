@@ -18,10 +18,10 @@ Next authorised action and stop condition:
 
 Delegate PR drafting against the exact diff. Keep the draft outside the candidate checkout. Mark checks pending until evidence arrives. On resumption compare the recorded SHA to the actual head and distinguish reported results from checks run now.
 
-Approval of the code is not permission to push, publish, post a review or merge. Follow the user's authority and the applicable PR skill for each action.
+Approval of the code is not permission to push, publish, post a review or merge. Confirm the user authorised each action separately.
 
 ## Related
 
 - [Recover an interrupted assignment](recovery.md)
-- [GitHub PR creation](../pr-create/SKILL.md)
-- [GitHub PR review](../pr-review/SKILL.md)
+- [Prepare a pull request for approval](pull-request.md)
+- [Draft a review for the user to approve](review-comments.md)

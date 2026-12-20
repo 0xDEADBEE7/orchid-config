@@ -14,21 +14,10 @@ type: knowledge
 
 Worktrees separate files and staging areas, not ports, databases, caches or remote services. Assign isolated test resources too.
 
-```bash
-# Inspect existing ownership and pin the agreed starting point
-git status --short --branch
-git worktree list
-base=$(git rev-parse --verify "$start^{commit}")
-```
-
-```bash
-# Use a new branch and unused absolute path outside the source checkout
-git worktree add -b "$branch" "$dir" "$base"
-```
-
 Keep the user's uncommitted work intact. It won't follow a new worktree. If required inputs exist only there, agree how to share them before splitting. Reserve a separate integration checkout when combining branches.
 
 ## Related
 
-- [Start or resume an Orchid worker](dispatch.md)
+- [Choose a branching strategy](branches.md)
+- [Prepare a Git worktree for a worker](worktrees.md)
 - [Integrate only the commits you inspected](integration.md)

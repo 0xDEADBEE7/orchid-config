@@ -21,4 +21,4 @@ Send a revision to the original owner. Integrate the fix, then resume the review
 ## Related
 
 - [Leave a handoff another session can verify](handoff.md)
-- [GitHub PR review](../pr-review/SKILL.md)
+- [Draft a review for the user to approve](review-comments.md)
