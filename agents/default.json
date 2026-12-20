@@ -1,10 +1,15 @@
 {
   "prompt": "default",
-  "connection": "codex",
+  "connection": "codex-astra",
+  "workspace": [
+    "/tmp/orchid/",
+    "~/.config/orchid/",
+    "~/.config/scribble/"
+  ],
   "tools": [
     "bash",
     "fs_read",
     "fs_edit"
   ],
-  "max_tokens": 120000
+  "max_tokens": 200000
 }

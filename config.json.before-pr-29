@@ -1,0 +1,16 @@
+{
+  "log_level": "debug",
+  "bash_setup": {
+    "file": "~/.agentrc",
+    "shell": "bash"
+  },
+  "hooks": {
+    "on-event": [
+      {"script": "hooks/codex-usage.py", "timeout": 6}
+    ],
+    "on-turn-end": [
+      {"script": "hooks/notify-parent.sh"},
+      {"script": "hooks/codex-usage.py", "timeout": 6}
+    ]
+  }
+}

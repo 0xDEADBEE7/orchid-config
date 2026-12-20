@@ -2,7 +2,7 @@
   "interface": "openai",
   "base_url": "https://chatgpt.com/backend-api/codex",
   "auth": "openai-codex",
-  "model": "gpt-5.6-sol",
+  "model": "gpt-6.2-sol",
   "params": {},
   "headers": {}
 }

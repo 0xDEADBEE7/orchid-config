@@ -1,6 +1,30 @@
 {
   "log_level": "debug",
+  "bash_setup": {
+    "file": "~/.agentrc",
+    "shell": "bash"
+  },
   "hooks": {
-    "on-turn-end": [{"script": "hooks/notify-parent.sh"}]
+    "on-event": [
+      {
+        "timeout": 6,
+        "run": "python3 \"$ORCHID_CONFIG/hooks/codex-usage.py\" || exit 1",
+        "eq": {
+          "subscription.auth": "openai-codex"
+        }
+      }
+    ],
+    "on-turn-end": [
+      {
+        "run": "sh \"$ORCHID_CONFIG/hooks/notify-parent.sh\""
+      },
+      {
+        "timeout": 6,
+        "run": "python3 \"$ORCHID_CONFIG/hooks/codex-usage.py\" || exit 1",
+        "eq": {
+          "subscription.auth": "openai-codex"
+        }
+      }
+    ]
   }
 }
